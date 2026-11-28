@@ -1,9 +1,5 @@
 # Relatório — Projeto CRUD de vagas com SQLite
 
-**Integrante:** Beatriz Ferreira  
-**Turma:** 1º DS  
-**Data:** 28/11/2026
-
 ## 1. Como o projeto funciona
 
 ### 1.1 Objetivo da aplicação e significado de CRUD
